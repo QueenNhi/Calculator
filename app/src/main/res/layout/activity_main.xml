@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F4F4"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:elevation="4dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <EditText
+                android:id="@+id/edt_soA"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Số thứ nhất"
+                android:textSize="24sp"
+                android:background="@null"
+                android:inputType="numberDecimal"
+                android:gravity="end"/>
+
+            <EditText
+                android:id="@+id/edt_soB"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Số thứ hai"
+                android:textSize="24sp"
+                android:background="@null"
+                android:inputType="numberDecimal"
+                android:gravity="end"
+                android:layout_marginTop="10dp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#DDD"
+                android:layout_marginVertical="10dp"/>
+
+            <TextView
+                android:id="@+id/txt_ketqua"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="35sp"
+                android:textStyle="bold"
+                android:textColor="#2196F3"
+                android:gravity="end" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:rowCount="3"
+        android:alignmentMode="alignMargins"
+        android:columnOrderPreserved="false">
+
+        <Button android:id="@+id/btn_cong" android:layout_columnWeight="1" android:text="CỘNG (+)" android:backgroundTint="#FF9800" android:layout_margin="8dp" android:padding="20dp"/>
+        <Button android:id="@+id/btn_tru" android:layout_columnWeight="1" android:text="TRỪ (-)" android:backgroundTint="#FF9800" android:layout_margin="8dp" android:padding="20dp"/>
+        <Button android:id="@+id/btn_nhan" android:layout_columnWeight="1" android:text="NHÂN (x)" android:backgroundTint="#FF9800" android:layout_margin="8dp" android:padding="20dp"/>
+        <Button android:id="@+id/btn_chia" android:layout_columnWeight="1" android:text="CHIA (/)" android:backgroundTint="#FF9800" android:layout_margin="8dp" android:padding="20dp"/>
+
+        <Button
+            android:id="@+id/btn_chuyen_man_hinh"
+            android:layout_columnSpan="2"
+            android:layout_columnWeight="1"
+            android:text="XEM CHI TIẾT"
+            android:backgroundTint="#4CAF50"
+            android:layout_marginTop="20dp"/>
+    </GridLayout>
+
+</LinearLayout>
